@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.8.1](https://github.com/karyl-chan/plugin-radio/compare/v0.8.0...v0.8.1) (2026-12-23)
+
+
+### Bug Fixes
+
+* **deps:** bump vite to 6.4.6 for CVE-2026-140097 ([c38c4a5](https://github.com/karyl-chan/plugin-radio/commit/c38c4a54a9afd5ecb7c5fcafd38f95a9608f8bcb))
+* **deps:** bump vite to 6.4.6 for CVE-2026-140097 ([9d8fa57](https://github.com/karyl-chan/plugin-radio/commit/9d8fa57bc3965edc891bc366fb784965eccec0c5))
+
 ## [0.8.0](https://github.com/karyl-chan/plugin-radio/compare/v0.7.1...v0.8.0) (2026-10-25)
 
 
